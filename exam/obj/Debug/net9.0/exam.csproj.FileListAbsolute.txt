@@ -1,0 +1,14 @@
+/Users/egor/dev/exam/exam/bin/Debug/net9.0/exam
+/Users/egor/dev/exam/exam/bin/Debug/net9.0/exam.deps.json
+/Users/egor/dev/exam/exam/bin/Debug/net9.0/exam.runtimeconfig.json
+/Users/egor/dev/exam/exam/bin/Debug/net9.0/exam.dll
+/Users/egor/dev/exam/exam/bin/Debug/net9.0/exam.pdb
+/Users/egor/dev/exam/exam/obj/Debug/net9.0/exam.GeneratedMSBuildEditorConfig.editorconfig
+/Users/egor/dev/exam/exam/obj/Debug/net9.0/exam.AssemblyInfoInputs.cache
+/Users/egor/dev/exam/exam/obj/Debug/net9.0/exam.AssemblyInfo.cs
+/Users/egor/dev/exam/exam/obj/Debug/net9.0/exam.csproj.CoreCompileInputs.cache
+/Users/egor/dev/exam/exam/obj/Debug/net9.0/exam.dll
+/Users/egor/dev/exam/exam/obj/Debug/net9.0/refint/exam.dll
+/Users/egor/dev/exam/exam/obj/Debug/net9.0/exam.pdb
+/Users/egor/dev/exam/exam/obj/Debug/net9.0/exam.genruntimeconfig.cache
+/Users/egor/dev/exam/exam/obj/Debug/net9.0/ref/exam.dll
